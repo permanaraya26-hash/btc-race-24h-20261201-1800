@@ -1,8 +1,8 @@
 # cbBTC two-mode scalper — make.fun bounty entry
 
-[![make.fun](https://make.fun/badge/competition/btc-race-24h-20261201-1800)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![make.fun](https://make.fun/badge/entrant/swift-coyote-45)](https://make.fun/profile/swift-coyote-45)
-[![make.fun](https://make.fun/badge/build/makefun)](https://make.fun/)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/permanaraya26-hash/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/permanaraya26-hash/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 Entry for the [make.fun bounty "Race a BTC trading bot live for 24
 hours"](https://make.fun/bounty/btc-race-24h-20261201-1800) (btc-race-24h-20261201-1800,
